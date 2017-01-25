@@ -1,0 +1,1 @@
+[SVGfilters example](http://html5.by/blog/svg-filters/)
