@@ -2,8 +2,8 @@ Welcome to the GoldenLinks wiki!
 # Golden Links!
 Иметь свой золотой запас ссылочек - это всегда полезно.
 
-## Языки программирования
-### JavaScript
+## [Programming Languages](https://github.com/KeyJoo/GoldenLinks/wiki/Programming_Languages)
+### [JavaScript](https://github.com/KeyJoo/GoldenLinks/wiki/JavaScript)
 
 
 ***
