@@ -1,1 +1,1 @@
-[Progamming Languages](https://github.com/KeyJoo/GoldenLinks/wiki/Programming-Languages)
+[Progamming Languages](https://github.com/KeyJoo/GoldenLinks/wiki/Programming-Languages) [Index](https://github.com/KeyJoo/GoldenLinks/wiki/Index-ENG)
