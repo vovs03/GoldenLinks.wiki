@@ -1,0 +1,1 @@
+[Python](https://github.com/KeyJoo/GoldenLinks/wiki/python)
