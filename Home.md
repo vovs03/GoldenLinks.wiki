@@ -1,4 +1,4 @@
-Welcome to the GoldenLinks wiki!
+Welcome to the GoldenLinks wiki! [Index](https://github.com/KeyJoo/GoldenLinks/wiki/Index-ENG)
 # Golden Links!
 Иметь свой золотой запас ссылочек - это всегда полезно.
 
